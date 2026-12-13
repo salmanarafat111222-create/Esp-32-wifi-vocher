@@ -20,4 +20,3 @@ jobs:
               source-url: https://github.io
           sketch-paths: |
             my_sketch
-          enable-bin-output: true
