@@ -19,3 +19,9 @@ jobs:
             
           sketch-paths: |
             my_sketch
+
+      - name: Upload binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware
+          path: build/**/*.bin
